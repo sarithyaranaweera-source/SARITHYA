@@ -3,7 +3,7 @@ def add(a, b):
 
 print(add(2, 3))
 
-def subtract(a, b):
-    return a - b
+def multiply(a, b):
+    return a * b
 
-print(subtract(5, 2))
+print(multiply(5, 2))
